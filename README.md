@@ -1,11 +1,11 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Vamsee%20Krishna%20Kasani&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20%2F%20ML%20Engineer%20%E2%80%A2%20LLMs%20%E2%80%A2%20RLHF%20%E2%80%A2%20GenAI%20%E2%80%A2%20Systems&descAlignY=58&descSize=18" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Vamsee%20Krishna%20Kasani&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineer%20at%20Microsoft%20Azure%20Core&descAlignY=58&descSize=18" alt="header" />
 </p>
 
 <p align="center">
   <a href="https://github.com/vamseekrishnakasani">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Building+smart+AI+systems+with+LLMs+%26+GenAI;Fine-tuning+models+with+RLHF;RAG+pipelines+%7C+Agentic+AI+%7C+MLOps;Systems+programming+in+Rust+%26+C%2B%2B" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=760&lines=Software+Engineer+at+Microsoft+Azure+Core;Distributed+systems+and+microservices;Rust+and+C%2B%2B+for+performance-critical+services;LLM+agents%2C+RAG+and+RLHF" alt="Typing SVG" />
   </a>
 </p>
 
@@ -17,13 +17,33 @@
 
 ## About Me
 
-I'm an **AI / ML Engineer** who builds intelligent systems where research meets real-world impact.
+I'm a **Software Engineer at Microsoft (Azure Core)** with 4+ years of experience building **distributed systems, microservices, and production AI/ML platforms** at cloud scale.
 
-- Working on **LLMs, RLHF fine-tuning, RAG, and agentic AI**
-- Applying ML to **security & trust**: fraud detection, phishing detection, fake-news classification, adversarial robustness
-- Exploring **high-performance systems** in Rust, C++, and the Linux kernel
-- Shipping models with **Docker, Kubernetes, Jenkins, and Azure**
-- **Open to opportunities** in AI/ML engineering and GenAI
+- Building **distributed systems** that drive the virtual machine lifecycle and Azure service deployments
+- Developing **performance-critical microservices in Rust and C++** with gRPC interfaces, alongside Python services
+- Designing **LLM-based AI agents** for incident triage and automated code review
+- Experienced with **event-driven architectures**: Kafka streaming, Redis caching, and asynchronous services
+- MS in Computer Science (AI and Machine Learning), University of Dayton
+
+---
+
+## Experience
+
+**Software Engineer, Microsoft (Azure Core)**, Redmond, WA | Jul 2025 to Present
+- Build and operate distributed systems for the VM lifecycle and Azure service deployments, with high availability at cloud scale
+- Develop performance-critical microservices in Rust and C++ with gRPC interfaces, plus Python services for automation and ML workflows
+- Design and deploy LLM-based AI agents for incident triage and an AI code review agent that catches memory leaks and unsafe resource patterns before production
+- Work across distributed-systems teams to integrate services into the Azure deployment pipeline, improving reliability, observability, and deployment safety
+
+**Software Engineer, Deloitte**, Hyderabad, India | Aug 2021 to Aug 2023
+- Designed high-throughput, low-latency asynchronous microservices in Python (FastAPI) and Go for real-time financial transaction processing
+- Built zero-loss Apache Kafka streaming pipelines with Redis caching for sub-millisecond lookups
+- Served ML anomaly detection models (XGBoost, PyTorch) on Triton Inference Server with ONNX optimization
+- Deployed services to Kubernetes on AWS (EKS) with Prometheus and Grafana monitoring
+
+**Software Engineer Trainee, Infosys**, Hyderabad, India | Jun 2020 to Jul 2021
+- Developed RESTful microservices and Kafka event-driven pipelines for a large-scale insurance platform
+- Deployed services through Jenkins CI/CD with Docker and Kubernetes
 
 ---
 
@@ -31,53 +51,56 @@ I'm an **AI / ML Engineer** who builds intelligent systems where research meets 
 
 ### Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=python,rust,cpp,c,java,js,ts,bash&perline=8" />
+  <img src="https://skillicons.dev/icons?i=rust,cpp,c,python,go,java,js,ts,bash&perline=9" />
 </p>
 
-### AI / ML & GenAI
+### Distributed Systems and Microservices
+<p>
+  <img src="https://img.shields.io/badge/Microservices-0078D4?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/gRPC-244C5A?style=for-the-badge&logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tokio-000000?style=for-the-badge&logo=rust&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST%20APIs-005571?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Event--Driven-6E40C9?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux%20Kernel-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+</p>
+
+**Focus areas:** Distributed systems, high-availability services, VM lifecycle and deployment infrastructure, async and event-driven design, RPC and service-to-service communication, systems programming in Rust and C++
+
+### AI / ML and GenAI
 <p>
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
   <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Anthropic%20Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
+  <img src="https://img.shields.io/badge/CrewAI-FF5A50?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/XGBoost-337AB7?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/YOLO-00FFFF?style=for-the-badge&logo=yolo&logoColor=black" />
   <img src="https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white" />
+  <img src="https://img.shields.io/badge/Triton%20Inference-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
 </p>
 
-**Specialties:** LLM Fine-tuning · RLHF / Reward Modeling · RAG · Agentic AI · NLP (RoBERTa, Transformers) · Computer Vision · Adversarial Robustness · Hyperparameter Tuning · Model Optimization
+**Specialties:** LLM agents, RAG, fine-tuning (LoRA, QLoRA, RLHF), NLP, computer vision, real-time inference, model optimization
 
-### Data
+### Backend and Data
 <p>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" />
   <img src="https://img.shields.io/badge/Vector%20DBs-FF6F61?style=for-the-badge&logoColor=white" />
 </p>
 
-### Backend & Systems
+### Cloud and DevOps
 <p>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/gRPC-244C5A?style=for-the-badge&logo=google&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tokio-000000?style=for-the-badge&logo=rust&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux%20Kernel-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=azure,aws,docker,kubernetes,jenkins,prometheus,grafana,git,github,linux&perline=10" />
 </p>
 
-### Cloud & DevOps
-<p>
-  <img src="https://skillicons.dev/icons?i=azure,aws,gcp,docker,kubernetes,jenkins,git,github,githubactions,linux&perline=10" />
-</p>
+### Certifications
+- Microsoft Certified: Azure AI Apps and Agents Developer Associate
+- Microsoft Certified: Azure AI Fundamentals
 
 ---
 
@@ -151,12 +174,12 @@ I'm an **AI / ML Engineer** who builds intelligent systems where research meets 
 
 | Area | Projects |
 |---|---|
-| AI Security | [Phishing URL Detection](https://github.com/vamseekrishnakasani/Phishing-URL-Detection) · [Robustness of AI](https://github.com/vamseekrishnakasani/Robustness-of-AI) · [Spam Classifier](https://github.com/vamseekrishnakasani/Spam_classifier) |
-| ML Engineering | [ML Model Optimization](https://github.com/vamseekrishnakasani/ML_Model_Optimization) · [Hyperparameter Tuning](https://github.com/vamseekrishnakasani/Model_Hyperparameters_Tuning) · [Feature Selection Using Entropy](https://github.com/vamseekrishnakasani/Feature-Selection-Using-Entropy) |
-| Vision & Audio | [Covid Detection (X-Ray)](https://github.com/vamseekrishnakasani/Covid-Detection) · [Spoken Digit Classifier](https://github.com/vamseekrishnakasani/digit-classifier-with-audio) |
-| Foundations | [Neural Networks in PyTorch](https://github.com/vamseekrishnakasani/Neural-Networks-Using-Pytorch) · [Linear Regression from Scratch](https://github.com/vamseekrishnakasani/linear-regression-house-prices) · [Logistic Regression](https://github.com/vamseekrishnakasani/Logistic_Regression) |
-| DevOps & Backend | [Dockerized Web App on K8s](https://github.com/vamseekrishnakasani/Dockerized-Web-Application) · [Bookstore API (JWT)](https://github.com/vamseekrishnakasani/Bookstore-API) · [Backend API Server](https://github.com/vamseekrishnakasani/Backend-api-server) · [Azure ARM Deployment](https://github.com/vamseekrishnakasani/ARM_Template_Deployment) |
-| Rust | [Rust gRPC (Tonic)](https://github.com/vamseekrishnakasani/helloworld-tonic) · [Rust Learning](https://github.com/vamseekrishnakasani/Rust-Learning) |
+| AI Security | [Phishing URL Detection](https://github.com/vamseekrishnakasani/Phishing-URL-Detection), [Robustness of AI](https://github.com/vamseekrishnakasani/Robustness-of-AI), [Spam Classifier](https://github.com/vamseekrishnakasani/Spam_classifier) |
+| ML Engineering | [ML Model Optimization](https://github.com/vamseekrishnakasani/ML_Model_Optimization), [Hyperparameter Tuning](https://github.com/vamseekrishnakasani/Model_Hyperparameters_Tuning), [Feature Selection Using Entropy](https://github.com/vamseekrishnakasani/Feature-Selection-Using-Entropy) |
+| Vision & Audio | [Covid Detection (X-Ray)](https://github.com/vamseekrishnakasani/Covid-Detection), [Spoken Digit Classifier](https://github.com/vamseekrishnakasani/digit-classifier-with-audio) |
+| Foundations | [Neural Networks in PyTorch](https://github.com/vamseekrishnakasani/Neural-Networks-Using-Pytorch), [Linear Regression from Scratch](https://github.com/vamseekrishnakasani/linear-regression-house-prices), [Logistic Regression](https://github.com/vamseekrishnakasani/Logistic_Regression) |
+| DevOps & Backend | [Dockerized Web App on K8s](https://github.com/vamseekrishnakasani/Dockerized-Web-Application), [Bookstore API (JWT)](https://github.com/vamseekrishnakasani/Bookstore-API), [Backend API Server](https://github.com/vamseekrishnakasani/Backend-api-server), [Azure ARM Deployment](https://github.com/vamseekrishnakasani/ARM_Template_Deployment) |
+| Rust | [Rust gRPC (Tonic)](https://github.com/vamseekrishnakasani/helloworld-tonic), [Rust Learning](https://github.com/vamseekrishnakasani/Rust-Learning) |
 
 </details>
 
@@ -182,7 +205,7 @@ I'm an **AI / ML Engineer** who builds intelligent systems where research meets 
 ## Currently
 
 - Building **agentic AI** systems for real-world automation
-- Going deeper on **Rust** for high-performance backends
+- Building high-performance **distributed services in Rust and C++**
 - Reading about **LLM alignment, evaluation, and efficient inference**
 - Open to collaborating on **GenAI, RAG, and ML security** projects
 
