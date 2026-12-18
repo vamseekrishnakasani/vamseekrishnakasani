@@ -196,9 +196,6 @@ I'm a **Software Engineer at Microsoft (Azure Core)** with 4+ years of experienc
   <img src="https://streak-stats.demolab.com?user=vamseekrishnakasani&theme=tokyonight&hide_border=true" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vamseekrishnakasani&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-</p>
 
 ---
 
