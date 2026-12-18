@@ -1,11 +1,11 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Vamsee%20Krishna%20Kasani&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineer%20at%20Microsoft%20Azure%20Core&descAlignY=58&descSize=18" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Vamsee%20Krishna%20Kasani&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineer%20-%20Distributed%20Systems%20-%20AI%2FML&descAlignY=58&descSize=18" alt="header" />
 </p>
 
 <p align="center">
   <a href="https://github.com/vamseekrishnakasani">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=760&lines=Software+Engineer+at+Microsoft+Azure+Core;Distributed+systems+and+microservices;Rust+and+C%2B%2B+for+performance-critical+services;LLM+agents%2C+RAG+and+RLHF" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=760&lines=Software+Engineer+building+cloud-scale+systems;Distributed+systems+and+microservices;Rust+and+C%2B%2B+for+performance-critical+services;LLM+agents%2C+RAG+and+RLHF" alt="Typing SVG" />
   </a>
 </p>
 
@@ -17,33 +17,13 @@
 
 ## About Me
 
-I'm a **Software Engineer at Microsoft (Azure Core)** with 4+ years of experience building **distributed systems, microservices, and production AI/ML platforms** at cloud scale.
+I'm a **Software Engineer** with 4+ years of experience building **distributed systems, microservices, and production AI/ML platforms** at cloud scale.
 
-- Building **distributed systems** that drive the virtual machine lifecycle and Azure service deployments
+- Building **distributed systems** for virtual machine lifecycle management and cloud service deployments
 - Developing **performance-critical microservices in Rust and C++** with gRPC interfaces, alongside Python services
 - Designing **LLM-based AI agents** for incident triage and automated code review
 - Experienced with **event-driven architectures**: Kafka streaming, Redis caching, and asynchronous services
-- MS in Computer Science (AI and Machine Learning), University of Dayton
-
----
-
-## Experience
-
-**Software Engineer, Microsoft (Azure Core)**, Redmond, WA | Jul 2025 to Present
-- Build and operate distributed systems for the VM lifecycle and Azure service deployments, with high availability at cloud scale
-- Develop performance-critical microservices in Rust and C++ with gRPC interfaces, plus Python services for automation and ML workflows
-- Design and deploy LLM-based AI agents for incident triage and an AI code review agent that catches memory leaks and unsafe resource patterns before production
-- Work across distributed-systems teams to integrate services into the Azure deployment pipeline, improving reliability, observability, and deployment safety
-
-**Software Engineer, Deloitte**, Hyderabad, India | Aug 2021 to Aug 2023
-- Designed high-throughput, low-latency asynchronous microservices in Python (FastAPI) and Go for real-time financial transaction processing
-- Built zero-loss Apache Kafka streaming pipelines with Redis caching for sub-millisecond lookups
-- Served ML anomaly detection models (XGBoost, PyTorch) on Triton Inference Server with ONNX optimization
-- Deployed services to Kubernetes on AWS (EKS) with Prometheus and Grafana monitoring
-
-**Software Engineer Trainee, Infosys**, Hyderabad, India | Jun 2020 to Jul 2021
-- Developed RESTful microservices and Kafka event-driven pipelines for a large-scale insurance platform
-- Deployed services through Jenkins CI/CD with Docker and Kubernetes
+- MS in Computer Science (AI and Machine Learning)
 
 ---
 
@@ -97,10 +77,6 @@ I'm a **Software Engineer at Microsoft (Azure Core)** with 4+ years of experienc
 <p>
   <img src="https://skillicons.dev/icons?i=azure,aws,docker,kubernetes,jenkins,prometheus,grafana,git,github,linux&perline=10" />
 </p>
-
-### Certifications
-- Microsoft Certified: Azure AI Apps and Agents Developer Associate
-- Microsoft Certified: Azure AI Fundamentals
 
 ---
 
